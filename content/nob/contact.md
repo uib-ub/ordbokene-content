@@ -2,7 +2,7 @@
 ## Ofte stilte spørsmål:
 
 ### Hvilke formater finnes _Bokmålsordboka_ og _Nynorskordboka_ i?
-Nettsida ordbøkene.no er en mest brukte tjenesten vår. 
+Nettsida ordbøkene.no er den mest brukte tjenesten vår. 
 
 Appen Ordbøkene ble lansert i ny versjon for Android i november 2026. Denne fungerer med og uten nettilkobling. Oppdaterer du appen jevnlig, svarer innholdet til det du finner på nettsida. [Appen kan du laste ned i Google Play](https://play.google.com/store/apps/details?id=no.uib.ordbokene). Appen for iOS har ikke blitt oppdatert siden 2021, og iOS-brukere bør derfor bruke denne nettsida i stedet. [Les mer på hjelp-siden](/nob/help/smartphone) om hvordan du kan opprette snarvei til ordbøkene på startskjermen.
 
