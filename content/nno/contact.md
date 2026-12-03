@@ -1,9 +1,6 @@
 # Kontakt oss
 ## Ofte stilte spørsmål:
 
-### Kvifor fungerer ikkje appen?
-
-
 ### Kva format finst _Bokmålsordboka_ og _Nynorskordboka_ i?
 Nettsida ordbøkene.no er den mest brukte tenesta vår. 
 
