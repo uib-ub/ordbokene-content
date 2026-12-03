@@ -5,6 +5,14 @@
 ### Why isn't the app working?
 The Ordbøkene app and its content are no longer being updated, so you should use this website instead. [Read more on the help page](/eng/help/smartphone) on how to create a shortcut to the dictionaries on your mobile device's home screen.
 
+
+### What formats are Bokmålsordboka and Nynorskordboka available in?
+The website ordbokene.no is our most widely used service.
+
+A new version of the Ordbøkene app for Android was launched in November 2026. It works both online and offline. If you update the app regularly, its content will match what you find on the website. [Download the app from Google Play](https://play.google.com/store/apps/details?id=no.uib.ordbokene). Please note that words saved as favourites in the old app will not be transferred to the new version. The iOS app has not been updated since 2021, so iOS users should use this website instead. [Visit the help page](https://ordbokene.no/eng/help/smartphone) to learn how to add a shortcut to the dictionaries on your home screen.
+
+The website is also available as a downloadable progressive web app (PWA). The PWA works on computers, mobile phones and tablets. It can be used in Google Chrome, Microsoft Edge and Safari on Windows, Android, macOS and iOS. It is a useful backup if you have internet connection problems, as it also works offline. All pupils and students who are permitted to use ordbokene.no should download the PWA before tests and exams. [Download the PWA from this page](https://pwa.ordbokene.no/eng).
+
 ### Why are some words missing in the dictionaries?
 There are many words, both old and new, that are not included in dictionaries, but that you can still use. Normally, new words do not enter the dictionaries until they have been in use for a while and are established in the language. In the [Revision Project](/eng/about/revision-project), we add new words and remove unjustified gaps in the selection of words in the two dictionaries, but some of these gaps are due to differences between the two written languages. [Read more on the information page](/eng/about/missing-word)
 
