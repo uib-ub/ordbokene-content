@@ -1,11 +1,15 @@
 # Kontakt oss
 ## Ofte stilte spørsmål:
 
-### Hvorfor fungerer ikke appen?
-Appen Ordbøkene og innholdet i den blir ikke lenger oppdatert, og du bør derfor bruke denne nettsiden i stedet. [Les mer på hjelp-siden](/nob/help/smartphone) om hvordan du kan opprette snarvei til ordbøkene på startskjermen.
+### Hvilke formater finnes _Bokmålsordboka_ og _Nynorskordboka_ i?
+Nettsida ordbøkene.no er en mest brukte tjenesten vår. 
+
+Appen Ordbøkene ble lansert i ny versjon for Android i november 2026. Denne fungerer med og uten nettilkobling. Oppdaterer du appen jevnlig, svarer innholdet til det du finner på nettsida. [Appen kan du laste ned i Google Play](https://play.google.com/store/apps/details?id=no.uib.ordbokene). Appen for iOS har ikke blitt oppdatert siden 2021, og iOS-brukere bør derfor bruke denne nettsida i stedet. [Les mer på hjelp-siden](/nob/help/smartphone) om hvordan du kan opprette snarvei til ordbøkene på startskjermen.
+
+Nettsida finnes dessuten i en nedlastbar versjon, en såkalt progressiv web-applikasjon (PWA). PWA-en fungerer på datamaskiner, mobiltelefoner og nettbrett, og den kan brukes i nettleserne Google Chrome, Microsoft Edge og Safari med operativsystemene Windows, Android, macOS og iOS. Den er velegnet som reserveløsning i prøvesituasjoner der det oppstår problemer med nettet, da denne også fungerer uten nett. Alle elever og studenter som har lov til å bruke ordbøkene.no, bør laste ned PWA-en før prøver og eksamen. [Last ned PWA-en fra denne sida](https://pwa.ordbokene.no/nob).  
 
 ### Hvorfor mangler noen ord i ordbøkene?
-Det finnes mange ord, både gamle og nye, som ikke er med i ordbøkene, men som du gjerne kan bruke likevel. Normalt kommer ikke nye ord inn i ordbøkene før de har vært i bruk en stund og er etablerte i språket. I [Revisjonsprosjektet](/nob/about/revision-project) legger vi inn nye ord og fjerner umotiverte hull i ordutvalget i de to ordbøkene, men en del av disse hullene skyldes forskjeller mellom de to skriftspråkene. [Les mer på informasjonssiden](/nob/about/missing-word)
+Det finnes mange ord, både gamle og nye, som ikke er med i ordbøkene, men som du gjerne kan bruke likevel. Normalt kommer ikke nye ord inn i ordbøkene før de har vært i bruk en stund og er etablerte i språket. Redaksjonen legger inn nye ord og fjerner umotiverte hull i ordutvalget i de to ordbøkene, men en del av disse hullene skyldes forskjeller mellom de to skriftspråkene. [Les mer på informasjonssiden](/nob/about/missing-word)
 
 ### Kan jeg slippe å trykke «vis bøying»?
 Ja, du kan endre dette i [innstillingene](/nob/settings), som du finner øverst og nederst på siden. Hak av for «Vis alltid bøyingstabellene».
