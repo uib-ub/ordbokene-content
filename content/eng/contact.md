@@ -2,10 +2,6 @@
 
 ## Frequently asked questions:
 
-### Why isn't the app working?
-The Ordbøkene app and its content are no longer being updated, so you should use this website instead. [Read more on the help page](/eng/help/smartphone) on how to create a shortcut to the dictionaries on your mobile device's home screen.
-
-
 ### What formats are Bokmålsordboka and Nynorskordboka available in?
 The website ordbokene.no is our most widely used service.
 
