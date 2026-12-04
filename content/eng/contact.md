@@ -2,10 +2,10 @@
 
 ## Frequently asked questions:
 
-### What formats are Bokmålsordboka and Nynorskordboka available in?
+### What formats are _Bokmålsordboka_ and _Nynorskordboka_ available in?
 The website ordbokene.no is our most widely used service.
 
-A new version of the Ordbøkene app for Android was launched in November 2026. It works both online and offline. If you update the app regularly, its content will match what you find on the website. [Download the app from Google Play](https://play.google.com/store/apps/details?id=no.uib.ordbokene). Please note that words saved as favourites in the old app will not be transferred to the new version. 
+A new version of the app Ordbøkene for Android was launched in November 2026. It works both online and offline. If you update the app regularly, its content will match what you find on the website. [Download the app from Google Play](https://play.google.com/store/apps/details?id=no.uib.ordbokene). Please note that words saved as favourites in the old app will not be transferred to the new version. 
 
 The iOS app has not been updated since 2021, so if you use iOS, you should use ordbokene.no instead. You can either add a shortcut to the dictionaries to your home screen, allowing you to open the website directly without going through your browser, or download a PWA version, as described below. [Visit the help page](https://ordbokene.no/eng/help/smartphone) to learn how to add a shortcut.
 
