@@ -12,17 +12,19 @@ The iOS app has not been updated since 2021, so if you use iOS, you should use o
 The website is also available as a downloadable version, known as a progressive web app (PWA). The PWA works on computers, mobile phones and tablets, and can be used in Google Chrome, Microsoft Edge and Safari on Windows, Android, macOS and iOS. It can be used as a backup if you have problems accessing the internet, as it also works offline. All pupils and students who are permitted to use ordbokene.no should download the PWA before tests and exams. [Download the PWA from this page](https://pwa.ordbokene.no/eng).
 
 ### Why are some words missing in the dictionaries?
-There are many words, both old and new, that are not included in dictionaries, but that you can still use. Normally, new words do not enter the dictionaries until they have been in use for a while and are established in the language. In the [Revision Project](/eng/about/revision-project), we add new words and remove unjustified gaps in the selection of words in the two dictionaries, but some of these gaps are due to differences between the two written languages. [Read more on the information page](/eng/about/missing-word)
+There are many words, both old and new, that are not included in dictionaries, but that you can still use. Normally, new words do not enter the dictionaries until they have been in use for a while and are established in the language. In the [Revision Project](/eng/about/revision-project), we add new words and remove unjustified gaps in the selection of words in the two dictionaries, but some of these gaps are due to differences between the two written languages. [Read more on the information page](/eng/about/missing-word).
 
 ### Can I avoid having to click "show inflection" and "show article"?
 Yes, you can change this in [settings](/eng/settings), located at the bottom of the page and in the navigation menu. Choose “Always show inflection tables in expanded articles”.
 
 ### Which pages need to be open for the dictionaries to work during the exam?
-[See what domains must be open](/eng/help/school)
+[See what domains must be open](/eng/help/school).
 
 ## Contact information
 ### The content of the dictionaries
 Feedback and questions regarding words, inflected forms and other content of the dictionaries: [ordbok@uib.no](mailto:ordbok@uib.no)
+
+If you have questions about clear, good and correct language usage, you can contact [the Language Council's answer service](mailto:sporsmal@sprakradet.no)
 
 ### Functionality and bug reports
 Report bugs or give feedback regarding the user interface: [ordbok-teknisk@uib.no](mailto:ordbok-teknisk@uib.no)
